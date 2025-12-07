@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KotRp — Купить донат | Валюта, Авто, Недвижимость</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- ЛОГО -->
+                <div class="logo">
+                    <div class="logo-icon">🐱</div>
+                    <div class="logo-text">
+                        <h1>KotRp</h1>
+                        <p>Car Parking Multiplayer RP</p>
+                    </div>
+                </div>
+
+                <!-- НАВИГАЦИЯ -->
+                <nav class="nav">
+                    <a href="#home" class="nav-link active">Главная</a>
+                    <a href="#currency" class="nav-link">Валюта</a>
+                    <a href="#cars" class="nav-link">Авто</a>
+                    <a href="#houses" class="nav-link">Дома</a>
+                    <a href="#about" class="nav-link">О проекте</a>
+                </nav>
+
+                <!-- КНОПКА БОТА -->
+                <a href="https://t.me/KotRp_Bot" class="btn telegram-btn" target="_blank">
+                    <i class="fab fa-telegram"></i> Наш бот
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ГЛАВНЫЙ БАННЕР -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">КУПИ ДОНАТ В KotRp</h2>
+                <p class="hero-subtitle">Валюта, автомобили, недвижимость — всё для комфортной игры!</p>
+                
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-bolt"></i>
+                        <span>Мгновенная выдача</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Безопасная оплата</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-headset"></i>
+                        <span>Поддержка 24/7</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#currency" class="btn primary-btn">
+                        <i class="fas fa-shopping-cart"></i> Смотреть товары
+                    </a>
+                    <a href="https://t.me/EgorikGames791" class="btn secondary-btn" target="_blank">
+                        <i class="fab fa-telegram"></i> Написать админу
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-number">33+</div>
+                    <div class="stat-label">авто в продаже</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100.000₽</div>
+                    <div class="stat-label">стартовый капитал</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">13</div>
+                    <div class="stat-label">активных игроков</div>
+                </div>
+            </div>
+        </div>
+    </section>    <!-- СОЦСЕТИ -->
+    <section class="socials">
+        <div class="container">
+            <h3 class="socials-title">Мы в социальных сетях</h3>
+            <div class="social-buttons">
+                <a href="https://t.me/KotRp1" class="social-btn tg" target="_blank">
+                    <i class="fab fa-telegram"></i> Telegram
+                </a>
+                <a href="https://www.youtube.com/@KotRpCPM" class="social-btn yt" target="_blank">
+                    <i class="fab fa-youtube"></i> YouTube
+                </a>
+                <a href="https://vk.com/club234484656" class="social-btn vk" target="_blank">
+                    <i class="fab fa-vk"></i> VK
+                </a>
+                <a href="#" class="social-btn inst" target="_blank">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ВАЛЮТА -->
+    <section id="currency" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-coins"></i>
+                    Игровая валюта
+                </h2>
+                <p class="section-desc">Покупайте валюту для покупки авто, домов и бизнесов</p>
+            </div>
+
+            <div class="products-grid" id="currencyProducts">
+                <!-- Карточки валюты загружаются через JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- АВТОМОБИЛИ -->
+    <section id="cars" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-car"></i>
+                    Автомобили
+                </h2>
+                <p class="section-desc">Эксклюзивные и премиальные авто для вашей коллекции</p>
+            </div>
+
+            <div class="products-grid" id="carsProducts">
+                <!-- Карточки авто загружаются через JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- НЕДВИЖИМОСТЬ -->
+    <section id="houses" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-home"></i>
+                    Недвижимость
+                </h2>
+                <p class="section-desc">Дома и апартаменты для комфортной игры</p>
+            </div>
+
+            <div class="products-grid" id="housesProducts">
+                <!-- Карточки домов загружаются через JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ИНФОРМАЦИЯ О ПРОЕКТЕ -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-card">
+                <div class="about-content">
+                    <h2 class="about-title">О проекте KotRp</h2>
+                    <p class="about-text">
+                        KotRp — легендарный ролевой проект в Car Parking Multiplayer, 
+                        который возвращается в 2025 году с обновлённой экономикой и системой!
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Полноценная экономика</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Telegram-бот с регистрацией</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Регулярные РП-сессии</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Активное комьюнити</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-cta">
+                    <a href="https://t.me/KotRP_Bot" class="btn primary-btn" target="_blank">
+                        <i class="fas fa-robot"></i> Перейти в бота
+                    </a>
+                    <p class="cta-note">Бот в разработке, основные функции уже работают</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="contacts-section">
+        <div class="container">
+            <h2 class="contacts-title">Контакты для связи</h2>
+            
+            <div class="contacts-grid">
+                <div class="contact-card">
+                    <i class="fas fa-user"></i>
+                    <h3>Основатель</h3>
+                    <a href="https://t.me/EgorikGames791" target="_blank">@EgorikGames791</a>
+                    <p>По всем вопросам и покупкам</p>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>Чат проекта</h3>
+                    <a href="https://t.me/KotRp1" target="_blank">@KotRp1</a>
+                    <p>Общение и поддержка</p>
+                </div>
+                
+                <div class="contact-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Поддержать проект</h3>
+                    <p>Карта для переводов:</p>
+                    <div class="card-number">2200 7005 2523 9263</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- МОДАЛЬНОЕ ОКНО ОПЛАТЫ -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>💳 Оплата товара</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="product-info">
+                    <h4 id="modalProductTitle">Название товара</h4>
+                    <p id="modalProductDesc">Описание товара</p>
+                    <div class="product-price" id="modalProductPrice">0₽</div>
+                </div>
+                
+                <div class="payment-instructions">
+                    <h4>📋 Инструкция:</h4>
+                    <ol>
+                        <li><strong>Переведите сумму на карту:</strong></li>
+                        <div class="payment-card">
+                            <div class="card-number-large">2200 7005 2523 9263</div>
+                            <div class="card-bank">Тинькофф</div>
+                        </div>
+                        
+                        <li><strong>В комментарии укажите:</strong></li>
+                        <div class="payment-comment" id="modalPaymentComment">
+                            С сайта (Название товара)
+                        </div>
+                        
+                        <li><strong>Пришлите скриншот перевода:</strong></li>
+                        <div class="payment-contact">
+                            <a href="https://t.me/EgorikGames791" target="_blank">
+                                <i class="fab fa-telegram"></i> @EgorikGames791
+                            </a>
+                        </div>
+                    </ol>
+                </div>
+                
+                <div class="payment-note">
+                    <i class="fas fa-info-circle"></i>
+                    <p>Товар будет выдан в течение 15 минут после подтверждения оплаты</p>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="btn secondary-btn close-modal-btn">Закрыть</button>
+                <button class="btn primary-btn" id="confirmPaymentBtn">
+                    <i class="fas fa-check"></i> Я перевёл
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">🐱</div>
+                    <div>
+                        <h3>KotRp</h3>
+                        <p>Car Parking Multiplayer RP Project</p>
+                    </div>
+                </div>
+                
+                <div class="footer-info">
+                    <p>© 2025 KotRp. Все права защищены.</p>
+                    <p>Проект находится в стадии активной разработки</p>
+                    <p class="warning">Внимание: все покупки поддерживают развитие проекта!</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- СКРИПТЫ -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
